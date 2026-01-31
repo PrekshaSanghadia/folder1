@@ -1,3 +1,3 @@
-# Project 1
+# My first git file
 
-First file
+Created using cmd
